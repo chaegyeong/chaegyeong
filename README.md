@@ -29,7 +29,7 @@ Here are some ideas to get you started:
 
 ## Education 
 **2022.03 - 2025.02**  &nbsp;|&nbsp;  Undergraduate Studies in Psychology, The Catholic University of Korea <br>
-**2025.03 - Present** &nbsp;|&nbsp; B.S. in Software Convergence, Kyung Hee University
+**2025.03 - 2027.08** &nbsp;|&nbsp; B.S. in Software Convergence, Kyung Hee University
 
 ## 🏆 Awards
 ![KCC26](https://img.shields.io/badge/KCC%202026-4285F4?style=flat-square)
