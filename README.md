@@ -31,9 +31,6 @@ Here are some ideas to get you started:
 **2022.03 - 2025.02**  &nbsp;|&nbsp;  Undergraduate Studies in Psychology, The Catholic University of Korea <br>
 **2025.03 - Present** &nbsp;|&nbsp; B.S. in Software Convergence, Kyung Hee University
 
-### 🎓 Activities
-**KHUDA** (Data Analysis & AI Society, Kyung Hee University)
-
 ## 🏆 Awards
 ![KCC26](https://img.shields.io/badge/KCC%202026-4285F4?style=flat-square)
 ![Capstone](https://img.shields.io/badge/KHU%20Capstone%20Design%20Competition-EA4335?style=flat-square)
