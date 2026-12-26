@@ -28,6 +28,7 @@ Here are some ideas to get you started:
 ![Multimodal](https://img.shields.io/badge/Multimodal%20Learning-FBBC05?style=flat-square)
 
 ## Education 
+**2021.03 - 2025.02**  |  Undergraduate Studies in Psychology, The Catholic University of Korea
 **2025.03 - Present** &nbsp;|&nbsp; B.S. in Software Convergence, Kyung Hee University
 
 ### 🎓 Activities
